@@ -1,0 +1,12 @@
+app = "coin-bot"
+primary_region = "sin"
+
+kill_signal = "SIGINT"
+kill_timeout = 30
+
+[build]
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "1gb"
